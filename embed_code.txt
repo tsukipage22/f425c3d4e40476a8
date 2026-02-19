@@ -1,0 +1,5 @@
+Video URL:
+https://tsukipage22.github.io/player/?list=https://raw.githubusercontent.com/tsukipage22/f425c3d4e40476a8/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://tsukipage22.github.io/player/?list=https://raw.githubusercontent.com/tsukipage22/f425c3d4e40476a8/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
